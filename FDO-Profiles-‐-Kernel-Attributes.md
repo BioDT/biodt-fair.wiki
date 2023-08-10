@@ -1,10 +1,8 @@
-This page contains the current description of the kernel metadata attributes for the BioDT FDO Profiles. 
+The kernel attributes are mandatory to all BioDT FDOs regardless of their type. They contain fundamental information such as the type of digital object, license, author or the creation date. Other pages will tackle the type-specific attributes for each of the BioDT FDO Profiles. The definition of the FDO Types and Profiles (including the kernel and type-specific attributes) was set as one of the first tasks to tackle in the milestone [_MS26 - Implementation Plan for the FDO Layer by the RIs_](https://tt.eduuni.fi/sites/csc-rdi-fileshare/BioDT/WP5%20-%20Improving%20Quality%20of%20Data%2C%20Workflows%20and%20Models%20through%20FAIR%20Principles/Milestones/MS26%20Implementation%20Plan%20for%20the%20FDO%20Layer).
 
-The kernel attributes are mandatory to all BioDT FDOs regardless of their type. They contain fundamental information such as the type of digital object, license, author or the creation date. Other pages will tackle the type-specific attributes for each of the BioDT FDO Profiles.
+This page is intended as a place for documentation, and contains the current set of kernel metadata attributes for the BioDT FDO Profiles. However, in the discussions section changes can be suggested. Also, the FDO Profiles will be provided as RO-Crate Profiles in this repository.
 
-For now, the kernel attributes have been kept to a minimum. This is mainly to ease adoption by the different prototype digital twins (pDTs). As more attributes are needed, they can be incorporated to the list below.
-
-This page is intended as a place for documentation, to showcase and discuss the profile. However, the FDO Profiles will be provided as RO-Crate Profiles in this repository.
+For now, the kernel attributes have been kept to a minimum. This is mainly to ease adoption by the different prototype digital twins (pDTs). As more attributes are needed, they can be incorporated in the table below.
 
 ## Kernel Attributes Table
 
