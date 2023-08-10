@@ -1,12 +1,15 @@
-This page contains the current description of the kernel metadata attributes for the BioDT FDO Profiles. These attributes are shared among all BioDT FDOs, 
+This page contains the current description of the kernel metadata attributes for the BioDT FDO Profiles. 
 
-Other pages will tackle the type-specific attributes for each of the BioDT FDO Profiles.
+The kernel attributes are mandatory to all BioDT FDOs regardless of their type. They contain fundamental information such as the type of digital object, license, author or the creation date. Other pages will tackle the type-specific attributes for each of the BioDT FDO Profiles.
 
+For now, the kernel attributes have been kept to a minimum. This is mainly to ease adoption by the different prototype digital twins (pDTs). As more attributes are needed, they can be incorporated to the list below.
+
+This page is intended as a place for documentation, to showcase and discuss the profile. However, the FDO Profiles will be provided as RO-Crate Profiles in this repository.
 
 ## Kernel Attributes Table
 
 | Index | Property | Description | Type  |  Cardinality | Comments |  Example |
-|:---:|:---:|---|---|---|---|---|
+|:-:|:---:|:---------------|:---:|:-:|:---|:----:|
 | 1 | [profile](https://www.w3.org/ns/dx/prof/Profile) | The FDO profile that a certain metadata description follows. | [URL](https://schema.org/URL) | 1/1 |  | https://hdl.handle.net/21.T11148/d8de0819e144e4096645 |
 | 2 | [license](http://schema.org/license) | License for the FDO the metadata description is about.  |  [URL](https://schema.org/URL) | 1/1 | The FDO might have a certain license, however, the metadata file should have a CC0 license.  | http://creativecommons.org/licenses/by/4.0/ |
 | 3 | type | The type of digital object (e.g. Dataset, Model, Workflow...) from a controlled vocabulary in BioDT.  |  [Text](https://schema.org/Text) or [URL](https://schema.org/URL) | 1/1 |   | BioDTModel |
